@@ -1,0 +1,4 @@
+- **Sign Up and Login**: As a new user, I want to be able to create a new account using my email and password so that I can start playing the game. Once I have an account, I should be able to log in and out of my account.
+- **Start a New Game**: As a logged-in user, I want to be able to start a new game with Akinator so that I can test if it can guess the character I am thinking of.
+- **Answer Questions**: As a player, I want to be able to answer Akinator's questions with "yes", "no", or "I don't know", so that Akinator can guess the character I'm thinking of.
+- **View Past Games**: As a player, I want to be able to view my past games, including whether Akinator guessed the character correctly and the character's name.
